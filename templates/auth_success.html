@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication Successful!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 100%;
+            padding: 50px 40px;
+            text-align: center;
+        }
+        
+        .success-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 1s ease;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-20px);
+            }
+            60% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        
+        .success-box {
+            background: #d4edda;
+            border: 2px solid #c3e6cb;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+        
+        .success-box h3 {
+            color: #155724;
+            font-size: 18px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .success-box ul {
+            color: #155724;
+            font-size: 15px;
+            line-height: 1.8;
+            text-align: left;
+            list-style: none;
+            padding: 0;
+        }
+        
+        .success-box li {
+            margin-bottom: 10px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .success-box li:before {
+            content: "OK";
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .next-steps {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: left;
+        }
+        
+        .next-steps h3 {
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .next-steps p {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+        
+        .close-note {
+            color: #888;
+            font-size: 14px;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .emoji {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">OK</div>
+        <h1>All Set!</h1>
+        <p class="subtitle">Your scheduling agent is now connected and ready to help manage your calendar.</p>
+        
+        <div class="success-box">
+            <h3>What's Enabled:</h3>
+            <ul>
+                <li>Email monitoring for meeting requests</li>
+                <li>Calendar availability checking</li>
+                <li>Automatic meeting scheduling</li>
+                <li>Conflict notifications</li>
+            </ul>
+        </div>
+        
+        <div class="next-steps">
+            <h3>What Happens Next:</h3>
+            <p><span class="emoji"></span> <strong>Email Monitoring:</strong> The agent will check your inbox every 5 minutes for meeting requests.</p>
+            <p><span class="emoji"></span> <strong>Auto-Scheduling:</strong> When someone requests a meeting and you're free, it'll be added to your calendar automatically.</p>
+            <p><span class="emoji"></span> <strong>Conflict Handling:</strong> If there's a conflict, you'll get an email asking for your preferred time.</p>
+        </div>
+        
+        <div class="close-note">
+            Setup complete. You can close this page now.<br>
+            The scheduling agent is running in the background.
+        </div>
+    </div>
+</body>
+</html>

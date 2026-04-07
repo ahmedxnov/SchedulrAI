@@ -1,0 +1,30 @@
+# Email and Calendar APIs
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.80.0
+
+# AI and NLP
+openai>=1.0.0
+python-dateutil>=2.8.2
+dateparser>=1.1.8
+
+# Email parsing
+email-validator>=2.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Database and storage
+sqlalchemy>=2.0.0
+python-dotenv>=1.0.0
+
+# Async support
+aiohttp>=3.9.0
+asyncio>=3.4.3
+
+# Utilities
+pydantic>=2.0.0
+pytz>=2023.3
+
+# Web server for authentication
+flask>=3.0.0
+gunicorn>=21.2.0
